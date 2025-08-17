@@ -1,0 +1,11 @@
+title: | 
+  Model Compression: \
+  Knowledge distillation in Neural Networks
+subtitle: |
+    Final project for course \
+    *Głębokie i Grafowe Sieci Neuronowe*
+author: Mateusz Mazur
+# header-includes:
+    # - \usepackage[polish]{babel} # sudo apt install texlive-lang-polish
+link-citations: true
+aspectratio: 169
